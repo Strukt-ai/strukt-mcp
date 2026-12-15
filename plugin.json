@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "strukt-ai",
+  "displayName": "Strukt AI",
+  "version": "1.0.0",
+  "description": "Turn any 2D floor plan (PDF, PNG, JPG, WEBP) into a furnished, walkable photoreal 3D home with SketchUp, Blender, GLB, and IFC exports.",
+  "homepage": "https://www.struktai.work/mcp",
+  "repository": "https://github.com/Strukt-ai/strukt-mcp",
+  "logo": "./assets/icon.png",
+  "icon": "./assets/logo-mark.svg",
+  "keywords": [
+    "mcp",
+    "3d",
+    "floor-plan",
+    "architecture",
+    "interior-design",
+    "blender",
+    "sketchup",
+    "cad"
+  ]
+}
