@@ -2,10 +2,7 @@
   "mcpServers": {
     "strukt": {
       "type": "http",
-      "url": "https://api.struktai.work/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_STRK_API_KEY"
-      }
+      "url": "https://api.struktai.work/mcp"
     }
   }
 }

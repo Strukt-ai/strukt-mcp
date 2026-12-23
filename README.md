@@ -1,65 +1,82 @@
 # Strukt AI MCP Server
 
-Official remote Model Context Protocol (MCP) server for **[Strukt AI](https://www.struktai.work/mcp)** — turn any 2D floor plan (`PDF`, `PNG`, `JPG`, `WEBP`) into an editable, furnished, photorealistic 3D home you can walk through in your browser or export to **SketchUp (`.skp`)**, **Blender (`.blend`)**, **`.glb`**, and **`.ifc`**.
+Give your AI a floor plan, or describe a home. It designs the house, [Strukt AI](https://www.struktai.work/mcp) builds it, and you get a link to walk through it in your browser.
 
-- **Remote MCP Endpoint (Streamable HTTP):** `https://api.struktai.work/mcp`
-- **Authentication:** OAuth 2.1 + PKCE (Claude / ChatGPT Connectors) or revocable `strk_` personal access key from [app.struktai.work/account](https://app.struktai.work/account)
-- **Interactive Guide & Tool Playground:** [www.struktai.work/mcp](https://www.struktai.work/mcp)
-- **Pricing:** Flat `$5` / 30-day MCP Compute Pass + BYOK (zero token markup, no auto-renewal)
-- **Support:** hello@struktai.work
+![A furnished two-bedroom home seen from above with its roof removed](assets/mcp-own-ai-house.webp)
 
-## Tools (8)
+*Designed by Claude through this connection in 18 minutes, from a written description.*
 
-| Tool | Description |
-|---|---|
-| `get_upload_url` | Presigned upload link for any 2D floor plan image or PDF |
-| `create_house` | Raise furnished 3D rooms, millwork, and exterior from the uploaded floor plan |
-| `revise_house` | Edit finishes, layouts, or furniture in plain English on an existing 3D home |
-| `bake_house` | Render whole-house photoreal HDR lighting for desktop & mobile walkthroughs |
-| `get_house` | Live build status, rendered room stills, CAD/3D exports, and shareable 3D walkthrough link |
-| `list_styles` | Inspect all 6 built-in architectural material palettes |
-| `get_account` | Live remaining compute minutes, lighting passes, and daily house quota |
-| `list_houses` | List every 3D home and revision built on your account |
+- **Address (Streamable HTTP):** `https://api.struktai.work/mcp`
+- **Sign-in:** in your browser, once (OAuth 2.1)
+- **AI key:** not needed. Your own AI app designs the house.
+- **Price:** $5 for a 30-day MCP Pass. It is a one-time payment and does not renew. You can connect and look around without it.
 
-## Quick Connect
+## Connect
 
-### Claude Desktop / Claude Web / ChatGPT Connectors
-Add the remote MCP server URL directly:
+[![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-black)](https://cursor.com/install-mcp?name=strukt&config=eyJ1cmwiOiJodHRwczovL2FwaS5zdHJ1a3RhaS53b3JrL21jcCJ9)
+[![Add to VS Code](https://img.shields.io/badge/Add_to-VS_Code-0066b8)](https://vscode.dev/redirect/mcp/install?name=strukt&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.struktai.work%2Fmcp%22%7D)
 
-```text
-https://api.struktai.work/mcp
-```
+**Claude and ChatGPT:** add a custom connector with the address `https://api.struktai.work/mcp`, then sign in.
 
-### Claude Code CLI
+**Claude Code:** run this, then type `/mcp`, choose strukt and sign in.
 
 ```bash
-claude mcp add --transport http strukt https://api.struktai.work/mcp \
-  --header "Authorization: Bearer <your_strk_key>"
+claude mcp add --transport http strukt https://api.struktai.work/mcp
 ```
 
-### Cursor / Antigravity / VS Code / Grok Build (`mcp.json`)
+**Other editors (`mcp.json`):**
 
 ```json
 {
   "mcpServers": {
     "strukt": {
-      "url": "https://api.struktai.work/mcp",
-      "headers": {
-        "Authorization": "Bearer <your_strk_key>"
-      }
+      "url": "https://api.struktai.work/mcp"
     }
   }
 }
 ```
 
-## Example Prompt
+If your app can't open the sign-in, make an access key on your [account page](https://app.struktai.work/account) and send it as `Authorization: Bearer <key>`.
 
-> "Upload `3bhk-floorplan.pdf` to Strukt AI, build a furnished Contemporary Indian 3D home, bake photoreal lighting, and give me the walkable 3D link plus the SketchUp `.skp` export."
+## Try it
+
+> Here is my floor plan. Build it as a furnished 3D home with a warm, modern interior and give me the link to walk through it.
+
+> Design a two-bedroom house with an open kitchen and a covered terrace. Show me pictures before you finish it.
+
+> Make the living room walls darker and swap the dining table for a round one.
+
+## Tools
+
+**Your AI designs the house (no AI key)**
+
+| Tool | What it does |
+|---|---|
+| `start_house_session` | Starts a house, from a floor plan or a description |
+| `get_design_guide` | The design rules and sizes your AI works with |
+| `search_assets` | Finds furniture in the library |
+| `apply_commands` | Adds or changes walls, rooms, openings and furniture |
+| `write_file`, `edit_file`, `read_file`, `list_files`, `run_script` | Blender Python, for anything the commands don't cover |
+| `build_preview`, `get_run`, `cancel_run` | Builds preview pictures, follows a build, stops it |
+| `finish_house` | Makes the finished house and its walk-through link |
+| `delete_house` | Deletes a finished house |
+
+**Strukt builds from your plan (on your own Gemini or OpenAI key)**
+
+| Tool | What it does |
+|---|---|
+| `create_house`, `revise_house` | Builds a furnished house from a floor plan, and changes it. The key stays in your own `.env`, goes along with each build, and is never saved |
+
+**For every house**
+
+| Tool | What it does |
+|---|---|
+| `get_account`, `list_styles`, `list_houses`, `get_house` | Your minutes, the styles, your houses and their links |
+| `get_upload_url`, `import_skp` | Uploads a floor plan or an existing SketchUp model |
+| `show_house` | Shows the house as a card in the chat, in apps that support MCP Apps |
+| `bake_house` | Photoreal lighting for the whole house |
+| `create_cinema_video`, `get_cinema_video` | A 25-second film of the house ($5, separate from the pass) |
 
 ## Links
 
-- Website: https://www.struktai.work
-- MCP Docs & Live Playground: https://www.struktai.work/mcp
-- WhatsApp Floor Plan Bot: https://www.struktai.work/whatsapp
-- Privacy Policy: https://www.struktai.work/privacy
-- Terms of Service: https://www.struktai.work/terms
+[Setup guide](https://www.struktai.work/mcp) · [Privacy](https://www.struktai.work/privacy) · [Terms](https://www.struktai.work/terms) · hello@struktai.work
