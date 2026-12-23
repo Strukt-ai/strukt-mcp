@@ -13,8 +13,10 @@ Give your AI a floor plan, or describe a home. It designs the house, [Strukt AI]
 
 ## Connect
 
-[![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-black)](https://cursor.com/install-mcp?name=strukt&config=eyJ1cmwiOiJodHRwczovL2FwaS5zdHJ1a3RhaS53b3JrL21jcCJ9)
-[![Add to VS Code](https://img.shields.io/badge/Add_to-VS_Code-0066b8)](https://vscode.dev/redirect/mcp/install?name=strukt&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.struktai.work%2Fmcp%22%7D)
+[![Add to VS Code](https://img.shields.io/badge/Add_to-VS_Code-0066b8?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=Strukt%20AI&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.struktai.work%2Fmcp%22%7D)
+[![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-black)](https://cursor.com/install-mcp?name=Strukt%20AI&config=eyJ1cmwiOiJodHRwczovL2FwaS5zdHJ1a3RhaS53b3JrL21jcCJ9)
+
+*One-click buttons: opens your editor → click **Install** → sign in with Google when prompted.*
 
 **Claude and ChatGPT:** add a custom connector with the address `https://api.struktai.work/mcp`, then sign in.
 
