@@ -18,6 +18,12 @@ Give your AI a floor plan, or describe a home. It designs the house, [Strukt AI]
 
 *One-click buttons: opens your editor → click **Install** → sign in with Google when prompted.*
 
+**Google Antigravity:** install as a native plugin (MCP server + `/design-3d-house` skill), then sign in with Google when prompted:
+
+```bash
+agy plugin install https://github.com/Strukt-ai/strukt-mcp
+```
+
 **Claude and ChatGPT:** add a custom connector with the address `https://api.struktai.work/mcp`, then sign in.
 
 **Claude Code:** run this, then type `/mcp`, choose strukt and sign in.

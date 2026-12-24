@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "strukt-ai",
+  "displayName": "Strukt AI",
+  "version": "1.1.0",
+  "description": "Design furnished, walkable 3D homes from a floor plan or text brief using headless Blender — inspect renders in chat and open the live 3D walkthrough.",
+  "logo": "assets/logo-mark.svg",
+  "suggestedPrompts": [
+    "Design a furnished 2-bedroom modern warm-luxury home from my floor plan and show preview renders before finishing",
+    "Build a single-story courtyard villa with an open oak kitchen and covered terrace, then give me the 3D walkthrough link",
+    "List my Strukt houses, load my pinned 3D editor notes on the latest home, and apply the changes"
+  ],
+  "author": {
+    "name": "Strukt AI",
+    "url": "https://www.struktai.work"
+  },
+  "homepage": "https://www.struktai.work/mcp",
+  "repository": "https://github.com/Strukt-ai/strukt-mcp",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "architecture",
+    "floor-plan",
+    "interior-design",
+    "blender",
+    "sketchup",
+    "cad",
+    "home-design",
+    "mcp"
+  ]
+}

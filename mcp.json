@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "strukt": {
-      "type": "http",
+      "type": "streamable-http",
       "url": "https://api.struktai.work/mcp"
     }
   }
