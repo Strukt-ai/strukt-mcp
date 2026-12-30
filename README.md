@@ -1,5 +1,9 @@
 # Strukt AI MCP Server
 
+[![Strukt-ai/strukt-mcp MCP server](https://glama.ai/mcp/servers/Strukt-ai/strukt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Strukt-ai/strukt-mcp)
+[![Add to VS Code](https://img.shields.io/badge/Add_to-VS_Code-0066b8?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=Strukt%20AI&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.struktai.work%2Fmcp%22%7D)
+[![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-black)](https://cursor.com/install-mcp?name=Strukt%20AI&config=eyJ1cmwiOiJodHRwczovL2FwaS5zdHJ1a3RhaS53b3JrL21jcCJ9)
+
 Give your AI a 2D floor plan — or describe a home in plain English. Your AI designs the layout and furniture, [Strukt AI](https://www.struktai.work/mcp) builds and renders it in headless Blender, and you get photoreal Cycles previews right in chat plus an interactive 3D walkthrough in your browser.
 
 ![A furnished two-bedroom home seen from above with its roof removed](assets/mcp-own-ai-house.webp)
@@ -73,4 +77,4 @@ If your app can't open a browser for OAuth (e.g. remote SSH/WSL), create a Beare
 
 ## Links
 
-[Setup guide](https://www.struktai.work/mcp) · [Account & 3D Studio Pass](https://app.struktai.work/account#mcp) · [Privacy](https://www.struktai.work/privacy) · [Terms](https://www.struktai.work/terms) · hello@struktai.work
+[Setup guide](https://www.struktai.work/mcp) · [Explore Live 3D Homes](https://www.struktai.work/explore) · [Compare vs Planner 5D & V-Ray](https://www.struktai.work/compare) · [Account & 3D Studio Pass](https://app.struktai.work/account#mcp) · [Glama Connector](https://glama.ai/mcp/connectors/work.struktai/strukt-mcp) · [Privacy](https://www.struktai.work/privacy) · [Terms](https://www.struktai.work/terms) · founder@struktai.work
