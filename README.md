@@ -1,4 +1,6 @@
 # Strukt AI MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-strukt-ai-strukt-mcp-ee88ab89/badge.svg)](https://www.tensorblock.co/mcp/servers/github-strukt-ai-strukt-mcp-ee88ab89)
+
 
 Give your AI a 2D floor plan — or describe a home in plain English. Your AI designs the layout and furniture, [Strukt AI](https://www.struktai.work/mcp) builds and renders it in headless Blender, and you get photoreal Cycles previews right in chat plus an interactive 3D walkthrough in your browser.
 
